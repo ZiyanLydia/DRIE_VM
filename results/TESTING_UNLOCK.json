@@ -1,0 +1,1 @@
+{"unlocked": true, "date": "2026-10-15", "note": "The testing lots 8-10 were closed during development and opened once for the final runs. online.data.load_stream and the raw readers refuse lots 8-10 unless this file records the unlock; delete it to restore the guard."}

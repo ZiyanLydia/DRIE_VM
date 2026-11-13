@@ -1,0 +1,32 @@
+{
+ "rl_2026-10-20g_tol0.15_p0.5_fn4": {
+  "converged": true,
+  "diff_last5_minus_prev5": -0.11495430641161875,
+  "standard_error": 6.509449446855797,
+  "chosen_steps": 1900000,
+  "chosen_synthetic_reward": -156.52083717138692,
+  "chosen_real_rmse_site": 0.19078061345387462,
+  "chosen_real_measured": 1.0,
+  "chosen_real_escape_rate": 0.0
+ },
+ "rl_2026-10-20g_tol0.15_p2_fn0": {
+  "converged": true,
+  "diff_last5_minus_prev5": 0.5731172521292365,
+  "standard_error": 10.993918966725824,
+  "chosen_steps": 2000000,
+  "chosen_synthetic_reward": -201.25476211251367,
+  "chosen_real_rmse_site": 0.21164287114863015,
+  "chosen_real_measured": 0.4000000000000001,
+  "chosen_real_escape_rate": 0.25
+ },
+ "rl_2026-10-20g_tol0.15_p2_fn4": {
+  "converged": true,
+  "diff_last5_minus_prev5": 1.77404648429561,
+  "standard_error": 8.974892452332426,
+  "chosen_steps": 1900000,
+  "chosen_synthetic_reward": -232.3634616665047,
+  "chosen_real_rmse_site": 0.19990569289082213,
+  "chosen_real_measured": 0.6307692307692307,
+  "chosen_real_escape_rate": 0.10714285714285714
+ }
+}

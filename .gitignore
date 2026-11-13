@@ -1,0 +1,8 @@
+# the dataset and the feature cache never enter the repository (download the dataset from Zenodo)
+data/
+cache/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+logs/
