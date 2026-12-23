@@ -29,12 +29,6 @@ ln -s <folder of the downloaded dataset> data/raw
 
 ## Reproducing the paper
 
-Table 1, Table 2 and Figure 2 are rebuilt from the included run folders, without rerunning anything:
-
-```
-.venv/bin/python experiments/paper_results.py
-```
-
 Each run folder comes from one command. Results are never overwritten: every run takes a new `--tag`.
 
 ```
@@ -46,6 +40,8 @@ python experiments/final_testing.py --tag <final tag>_rl --no-prediction --only-
     --rl rl_<tag>_tol0.15_p0.5_fn4:ckpt/ppo_1900000_steps.zip rl_<tag>_tol0.15_p2_fn0:ckpt/ppo_2000000_steps.zip rl_<tag>_tol0.15_p2_fn4:ckpt/ppo_1900000_steps.zip
 ```
 
-## License
+To re-create the table and figure:
 
-MIT.
+```
+.venv/bin/python experiments/paper_results.py
+```
