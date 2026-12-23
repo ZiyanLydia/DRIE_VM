@@ -48,4 +48,4 @@ python experiments/final_testing.py --tag <final tag>_rl --no-prediction --only-
 
 ## License
 
-MIT (`LICENSE`).
+MIT.
